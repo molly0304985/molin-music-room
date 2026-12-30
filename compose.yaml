@@ -1,0 +1,13 @@
+services:
+  guitar:
+    build: .
+    env_file: .env
+    environment:
+      GUITAR_HOST: 0.0.0.0
+    ports:
+      - "127.0.0.1:3072:3072"
+    volumes:
+      - guitar-data:/app/data
+    restart: unless-stopped
+volumes:
+  guitar-data:

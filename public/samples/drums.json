@@ -1,0 +1,200 @@
+{
+ "instrument": "Gogodze Phu Vol I/II + Big Rusty Drums + body_percussion + Dim Cabasa",
+ "license": "CC-BY-4.0",
+ "kits": {
+  "folk": [
+   {
+    "pad": 0,
+    "name": "低音",
+    "files": [
+     "drums/folk_0_rr1.flac",
+     "drums/folk_0_rr2.flac",
+     "drums/folk_0_rr3.flac"
+    ],
+    "gain": 1.0
+   },
+   {
+    "pad": 1,
+    "name": "拍边",
+    "files": [
+     "drums/folk_1_rr1.flac",
+     "drums/folk_1_rr2.flac",
+     "drums/folk_1_rr3.flac"
+    ],
+    "gain": 0.9
+   },
+   {
+    "pad": 2,
+    "name": "轻拍",
+    "files": [
+     "drums/folk_2_rr1.flac",
+     "drums/folk_2_rr2.flac",
+     "drums/folk_2_rr3.flac"
+    ],
+    "gain": 0.45
+   },
+   {
+    "pad": 3,
+    "name": "响沙",
+    "files": [
+     "drums/folk_3_rr1.flac",
+     "drums/folk_3_rr2.flac",
+     "drums/folk_3_rr3.flac"
+    ],
+    "gain": 0.75
+   },
+   {
+    "pad": 4,
+    "name": "指尖",
+    "files": [
+     "drums/folk_4_rr1.flac",
+     "drums/folk_4_rr2.flac",
+     "drums/folk_4_rr3.flac"
+    ],
+    "gain": 0.5
+   },
+   {
+    "pad": 5,
+    "name": "双击",
+    "files": [
+     "drums/folk_5_rr1.flac",
+     "drums/folk_5_rr2.flac",
+     "drums/folk_5_rr3.flac"
+    ],
+    "gain": 0.65,
+    "double": 0.064
+   },
+   {
+    "pad": 6,
+    "name": "箱体",
+    "files": [
+     "drums/folk_6_rr1.flac",
+     "drums/folk_6_rr2.flac",
+     "drums/folk_6_rr3.flac"
+    ],
+    "gain": 0.65
+   },
+   {
+    "pad": 7,
+    "name": "沙锤",
+    "files": [
+     "drums/folk_7_rr1.flac",
+     "drums/folk_7_rr2.flac",
+     "drums/folk_7_rr3.flac"
+    ],
+    "gain": 0.45
+   }
+  ],
+  "pop": [
+   {
+    "pad": 0,
+    "name": "底鼓",
+    "files": [
+     "drums/pop_0_rr1.flac",
+     "drums/pop_0_rr2.flac",
+     "drums/pop_0_rr3.flac"
+    ],
+    "gain": 1.4
+   },
+   {
+    "pad": 1,
+    "name": "军鼓",
+    "files": [
+     "drums/pop_1_rr1.flac",
+     "drums/pop_1_rr2.flac",
+     "drums/pop_1_rr3.flac"
+    ],
+    "gain": 0.85
+   },
+   {
+    "pad": 2,
+    "name": "闭镲",
+    "files": [
+     "drums/pop_2_rr1.flac",
+     "drums/pop_2_rr2.flac",
+     "drums/pop_2_rr3.flac"
+    ],
+    "gain": 0.5
+   },
+   {
+    "pad": 3,
+    "name": "开镲",
+    "files": [
+     "drums/pop_3_rr1.flac",
+     "drums/pop_3_rr2.flac",
+     "drums/pop_3_rr3.flac"
+    ],
+    "gain": 0.5
+   },
+   {
+    "pad": 4,
+    "name": "边击",
+    "files": [
+     "drums/pop_4_rr1.flac",
+     "drums/pop_4_rr2.flac",
+     "drums/pop_4_rr3.flac"
+    ],
+    "gain": 0.6
+   },
+   {
+    "pad": 5,
+    "name": "拍手",
+    "files": [
+     "drums/pop_5_rr1.flac",
+     "drums/pop_5_rr2.flac",
+     "drums/pop_5_rr3.flac"
+    ],
+    "gain": 0.7
+   },
+   {
+    "pad": 6,
+    "name": "通鼓B",
+    "files": [
+     "drums/pop_6_rr1.flac",
+     "drums/pop_6_rr2.flac",
+     "drums/pop_6_rr3.flac"
+    ],
+    "gain": 0.8
+   },
+   {
+    "pad": 7,
+    "name": "吊镲A",
+    "files": [
+     "drums/pop_7_rr1.flac",
+     "drums/pop_7_rr2.flac"
+    ],
+    "gain": 0.7
+   },
+   {
+    "pad": 8,
+    "name": "通鼓A",
+    "files": [
+     "drums/pop_8_rr1.flac",
+     "drums/pop_8_rr2.flac",
+     "drums/pop_8_rr3.flac"
+    ],
+    "gain": 0.8
+   },
+   {
+    "pad": 9,
+    "name": "通鼓C",
+    "files": [
+     "drums/pop_9_rr1.flac",
+     "drums/pop_9_rr2.flac",
+     "drums/pop_9_rr3.flac"
+    ],
+    "gain": 0.8
+   },
+   {
+    "pad": 10,
+    "name": "吊镲B",
+    "files": [
+     "drums/pop_10_rr1.flac",
+     "drums/pop_10_rr2.flac"
+    ],
+    "gain": 0.7
+   }
+  ]
+ },
+ "credit": "卡宏与鼓组:Karoryfer Samples(CC0);吊镲:Big Rusty Drums(CC0);拍手:body_percussion(CC0);沙锤:Dim Cabasa by kinwie(CC-BY-4.0,需署名)"
+}

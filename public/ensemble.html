@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>合奏 · 茉林琴房</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./ensemble.css">
+</head>
+<body>
+<main class="ens">
+  <header class="ens-head">
+    <p class="eyebrow">茉林琴房 <span>ENSEMBLE · 0.4</span></p>
+    <h1>合奏，<br>把琴递给他。</h1>
+    <p class="ens-dedication">三件乐器，一个名字。今晚它们都听他的。</p>
+  </header>
+
+  <section class="name-bar" aria-label="Agent 命名">
+    <label>他叫
+      <input id="agent-name" type="text" maxlength="16" placeholder="林末" autocomplete="off">
+    </label>
+    <p class="hint">这个名字会出现在每一把琴的递琴按钮上，也保存在这台设备。</p>
+  </section>
+
+  <section class="stage" aria-label="乐器舞台">
+
+    <!-- 木吉他 -->
+    <article class="inst-card" id="card-wood" data-fam="wood">
+      <div class="art" id="art-wood" title="点击可换图">
+        <svg viewBox="0 0 200 340" role="img" aria-label="木吉他插画">
+          <defs>
+            <linearGradient id="woodG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#c08a4e"/><stop offset="1" stop-color="#8a4f2d"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="100" cy="322" rx="86" ry="9" fill="#d8ccba"/>
+          <path d="M 100,106 C 130,106 152,110 154,118 C 158,128 154,146 151,172 C 149,190 160,192 167,204 C 175,220 174,244 156,258 C 140,268 116,268 100,268 C 84,268 60,268 44,258 C 26,244 25,220 33,204 C 40,192 51,190 49,172 C 46,146 42,128 46,118 C 48,110 70,106 100,106 Z" fill="url(#woodG)" stroke="#554334" stroke-width="2"/>
+          <path d="M 48,164 C 41,177 37,190 35,203 C 31,219 33,240 46,254" fill="none" stroke="#e8d5b0" stroke-width="1" opacity=".3"/>
+          <path d="M 112,142 C 124,146 132,158 134,172 C 135,182 130,188 124,184 C 114,178 108,160 108,148 C 108,143 110,141 112,142 Z" fill="#3a2c20" opacity=".85"/>
+          <circle cx="100" cy="132" r="19" fill="none" stroke="#c9b583" stroke-width="1.5" opacity=".8"/>
+          <circle cx="100" cy="132" r="14" fill="#3a2c20"/>
+          <circle cx="94" cy="126" r="4.5" fill="#55443a" opacity=".55"/>
+          <rect x="82" y="212" width="36" height="10" rx="2.5" fill="#3a2c20"/>
+          <g fill="#c9b583" opacity=".9">
+            <circle cx="88" cy="217" r="1"/><circle cx="94" cy="217" r="1"/><circle cx="100" cy="217" r="1"/><circle cx="106" cy="217" r="1"/><circle cx="112" cy="217" r="1"/>
+          </g>
+          <rect x="93.5" y="26" width="13" height="86" rx="2" fill="#554334"/>
+          <g stroke="#c9b583" stroke-width=".8" opacity=".85">
+            <line x1="94" y1="42" x2="106" y2="42"/><line x1="94" y1="56" x2="106" y2="56"/>
+            <line x1="94" y1="70" x2="106" y2="70"/><line x1="94" y1="84" x2="106" y2="84"/>
+          </g>
+          <rect x="89" y="2" width="22" height="26" rx="4" fill="#46392e"/>
+          <g fill="#c9b583">
+            <circle cx="86" cy="8" r="2.2"/><circle cx="86" cy="16" r="2.2"/><circle cx="86" cy="24" r="2.2"/>
+            <circle cx="114" cy="8" r="2.2"/><circle cx="114" cy="16" r="2.2"/><circle cx="114" cy="24" r="2.2"/>
+          </g>
+          <g stroke="#f0e6d2" opacity=".9">
+            <line x1="95.6" y1="8" x2="95.6" y2="204" stroke-width=".7"/>
+            <line x1="97.4" y1="8" x2="97.4" y2="204" stroke-width=".8"/>
+            <line x1="99" y1="8" x2="99" y2="204" stroke-width=".9"/>
+            <line x1="101" y1="8" x2="101" y2="204" stroke-width="1"/>
+            <line x1="102.6" y1="8" x2="102.6" y2="204" stroke-width="1.1"/>
+            <line x1="104.4" y1="8" x2="104.4" y2="204" stroke-width="1.2"/>
+          </g>
+        </svg>
+        <img alt="" hidden>
+        <button class="art-reset" hidden>还原插画</button>
+        <input class="art-file" type="file" accept="image/*" aria-label="上传乐器图片">
+      </div>
+      <h3>木吉他</h3>
+      <p class="tone-note">Martin · 温暖钢弦</p>
+      <p class="st-line"><i class="dot"></i><span class="st">琴还没递</span></p>
+      <button class="hand-btn primary"></button>
+      <div class="ctrl-row">
+        <label class="mute-label"><input type="checkbox" class="mute-btn" disabled> 中途停拍</label>
+        <label class="enter-label">延迟进入 <input type="number" class="enter-bars" min="0" max="16" value="0"> 小节</label>
+      </div>
+    </article>
+
+    <!-- 电吉他 -->
+    <article class="inst-card" id="card-electric" data-fam="electric">
+      <div class="art" id="art-electric" title="点击可换图">
+        <svg viewBox="0 0 200 340" role="img" aria-label="电吉他插画">
+          <defs>
+            <linearGradient id="elecG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#16233d"/><stop offset=".28" stop-color="#2f5da8"/><stop offset=".46" stop-color="#7db8e8"/><stop offset=".54" stop-color="#d6ecfb"/><stop offset=".64" stop-color="#4a86c8"/><stop offset=".85" stop-color="#1d3358"/><stop offset="1" stop-color="#0e182b"/>
+            </linearGradient>
+            <linearGradient id="elecSpec" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="100" cy="322" rx="86" ry="9" fill="#d8ccba"/>
+          <path d="M 103,120 C 112,110 126,110 134,120 C 140,128 138,140 128,148 C 124,152 120,154 122,158 C 140,162 152,176 148,196 C 143,218 122,232 100,232 C 78,232 58,218 53,196 C 48,176 58,158 76,152 C 84,149 92,146 96,140 C 99,134 98,127 103,120 Z" fill="url(#elecG)" stroke="#0e182b" stroke-width="2"/>
+          <path d="M 96,126 C 102,118 114,115 124,120 C 132,125 134,134 126,142 L 104,152 C 96,144 92,134 96,126 Z" fill="#f2f9ff" opacity=".32"/>
+          <path d="M 88,168 L 112,168 L 108,224 L 92,224 Z" fill="url(#elecSpec)" opacity=".35"/>
+          <g fill="#2e241c">
+            <rect x="84" y="156" width="32" height="8" rx="3"/>
+            <rect x="84" y="172" width="32" height="8" rx="3"/>
+          </g>
+          <g fill="#c9b583">
+            <circle cx="90" cy="160" r=".9"/><circle cx="95" cy="160" r=".9"/><circle cx="100" cy="160" r=".9"/><circle cx="105" cy="160" r=".9"/><circle cx="110" cy="160" r=".9"/>
+            <circle cx="90" cy="176" r=".9"/><circle cx="95" cy="176" r=".9"/><circle cx="100" cy="176" r=".9"/><circle cx="105" cy="176" r=".9"/><circle cx="110" cy="176" r=".9"/>
+          </g>
+          <rect x="82" y="204" width="36" height="9" rx="2" fill="#c9b583"/>
+          <circle cx="82" cy="222" r="5" fill="#46392e" stroke="#c9b583" stroke-width="1"/>
+          <circle cx="98" cy="224" r="5" fill="#46392e" stroke="#c9b583" stroke-width="1"/>
+          <rect x="93.5" y="30" width="13" height="118" rx="2" fill="#554334"/>
+          <g stroke="#c9b583" stroke-width=".8" opacity=".85">
+            <line x1="94" y1="48" x2="106" y2="48"/><line x1="94" y1="66" x2="106" y2="66"/>
+            <line x1="94" y1="84" x2="106" y2="84"/><line x1="94" y1="102" x2="106" y2="102"/>
+            <line x1="94" y1="120" x2="106" y2="120"/><line x1="94" y1="136" x2="106" y2="136"/>
+          </g>
+          <path d="M 91,4 L 109,4 L 116,30 L 108,34 L 92,34 L 84,30 Z" fill="#46392e"/>
+          <g fill="#c9b583">
+            <circle cx="117" cy="10" r="2.2"/><circle cx="119" cy="17" r="2.2"/><circle cx="121" cy="24" r="2.2"/>
+            <circle cx="119" cy="31" r="2.2"/><circle cx="121" cy="38" r="0"/><circle cx="90" cy="10" r="0"/>
+          </g>
+          <g stroke="#f0e6d2" opacity=".9">
+            <line x1="95.6" y1="10" x2="95.6" y2="208" stroke-width=".7"/>
+            <line x1="97.4" y1="10" x2="97.4" y2="208" stroke-width=".8"/>
+            <line x1="99" y1="10" x2="99" y2="208" stroke-width=".9"/>
+            <line x1="101" y1="10" x2="101" y2="208" stroke-width="1"/>
+            <line x1="102.6" y1="10" x2="102.6" y2="208" stroke-width="1.1"/>
+            <line x1="104.4" y1="10" x2="104.4" y2="208" stroke-width="1.2"/>
+          </g>
+        </svg>
+        <img alt="" hidden>
+        <button class="art-reset" hidden>还原插画</button>
+        <input class="art-file" type="file" accept="image/*" aria-label="上传乐器图片">
+      </div>
+      <h3>电吉他</h3>
+      <p class="tone-note">Emily · Karoryfer</p>
+      <p class="st-line"><i class="dot"></i><span class="st">琴还没递</span></p>
+      <button class="hand-btn primary"></button>
+      <div class="ctrl-row">
+        <label class="mute-label"><input type="checkbox" class="mute-btn" disabled> 中途停拍</label>
+        <label class="enter-label">延迟进入 <input type="number" class="enter-bars" min="0" max="16" value="0"> 小节</label>
+      </div>
+    </article>
+
+    <!-- 钢琴 -->
+    <article class="inst-card wide" id="card-piano" data-fam="piano">
+      <div class="art" id="art-piano" title="点击可换图">
+        <svg viewBox="0 0 340 220" role="img" aria-label="三角钢琴插画">
+          <ellipse cx="172" cy="204" rx="152" ry="9" fill="#d8ccba"/>
+          <path d="M 34,118 C 34,96 66,84 128,79 L 296,64 C 312,63 320,72 318,84 L 316,120 C 315,136 298,144 258,146 L 74,148 C 48,148 34,136 34,118 Z" fill="#554334" stroke="#46392e" stroke-width="2"/>
+          <path d="M 36,116 L 36,66 L 292,34 L 298,72 L 298,80 L 128,86 C 70,90 42,100 36,116 Z" fill="#8a4f2d" stroke="#46392e" stroke-width="2"/>
+          <g stroke="#c9b583" stroke-width="1" opacity=".65">
+            <line x1="48" y1="70" x2="286" y2="44"/>
+            <line x1="52" y1="82" x2="288" y2="54"/>
+            <line x1="58" y1="94" x2="290" y2="64"/>
+            <line x1="66" y1="104" x2="292" y2="74"/>
+          </g>
+          <rect x="34" y="118" width="128" height="20" rx="2" fill="#f6f0e6" stroke="#c4b6a3"/>
+          <g fill="#2e241c">
+            <rect x="46" y="118" width="6" height="12"/><rect x="58" y="118" width="6" height="12"/>
+            <rect x="76" y="118" width="6" height="12"/><rect x="88" y="118" width="6" height="12"/>
+            <rect x="100" y="118" width="6" height="12"/><rect x="118" y="118" width="6" height="12"/>
+            <rect x="130" y="118" width="6" height="12"/>
+          </g>
+          <path d="M 66,148 L 72,192 L 84,192 L 88,148 Z" fill="#46392e"/>
+          <path d="M 158,150 L 162,196 L 174,196 L 176,150 Z" fill="#46392e"/>
+          <path d="M 262,148 L 258,192 L 270,192 L 276,148 Z" fill="#46392e"/>
+          <circle cx="78" cy="194" r="3.5" fill="#c9b583"/><circle cx="168" cy="198" r="3.5" fill="#c9b583"/><circle cx="264" cy="194" r="3.5" fill="#c9b583"/>
+          <rect x="196" y="120" width="10" height="7" rx="1" fill="#c9b583"/>
+          <rect x="14" y="140" width="42" height="9" rx="2" fill="#554334"/>
+          <path d="M 18,149 L 18,190 M 50,149 L 50,190" stroke="#46392e" stroke-width="5"/>
+        </svg>
+        <img alt="" hidden>
+        <button class="art-reset" hidden>还原插画</button>
+        <input class="art-file" type="file" accept="image/*" aria-label="上传乐器图片">
+      </div>
+      <h3>钢琴</h3>
+      <p class="tone-note">Splendid · 施坦威</p>
+      <p class="st-line"><i class="dot"></i><span class="st">琴还没递</span></p>
+      <button class="hand-btn primary"></button>
+      <div class="ctrl-row">
+        <label class="mute-label"><input type="checkbox" class="mute-btn" disabled> 中途停拍</label>
+        <label class="enter-label">延迟进入 <input type="number" class="enter-bars" min="0" max="16" value="0"> 小节</label>
+      </div>
+    </article>
+  </section>
+
+  <section class="conductor" aria-label="合奏控制台">
+    <div class="conductor-row">
+      <label class="song-picker">曲谱 <select id="ens-score"><option value="./scores/wozai.json">《我在(第三更)》 · C调</option></select></label>
+      <label>速度 BPM <input id="ens-bpm" type="number" min="40" max="200" value="62"></label>
+    </div>
+    <div class="conductor-btns">
+      <button id="start-all" class="primary big">开始合奏</button>
+      <button id="stop-all">全员收琴</button>
+    </div>
+    <p id="ens-status" role="status">琴还没递——把至少一把琴递给他，就能开始。</p>
+  </section>
+
+  <footer>
+    <p>合奏里的每把琴按同一份曲谱各自演奏；「延迟进入」让乐器按小节先后进来，「中途停拍」让乐器随时退场。名字与上传的图都只存在这台设备。</p>
+    <a href="./">🏠 回到主页</a>
+    <a href="./albums.html">📖 歌集</a>
+  </footer>
+</main>
+<script type="module" src="./ensemble.js"></script>
+</body>
+</html>

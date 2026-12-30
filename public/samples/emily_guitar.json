@@ -1,0 +1,2167 @@
+{
+ "instrument": "Emily Guitar — Karoryfer",
+ "license": "CC0-1.0",
+ "samples": [
+  {
+   "path": "emily/db2_p_rr1.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/db2_p_rr2.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/db2_p_rr3.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/db2_mp_rr1.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/db2_mp_rr2.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/db2_mp_rr3.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/db2_mf_rr1.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/db2_mf_rr2.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/db2_mf_rr3.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/db2_f_rr1.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/db2_f_rr2.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/db2_f_rr3.wav",
+   "rootMidi": 37,
+   "lowMidi": 33,
+   "highMidi": 38,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_p_rr1.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_p_rr2.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_p_rr3.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_mp_rr1.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_mp_rr2.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_mp_rr3.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_mf_rr1.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_mf_rr2.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_mf_rr3.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_f_rr1.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_f_rr2.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/e2_f_rr3.wav",
+   "rootMidi": 40,
+   "lowMidi": 39,
+   "highMidi": 40,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_p_rr1.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_p_rr2.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_p_rr3.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_mp_rr1.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_mp_rr2.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_mp_rr3.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_mf_rr1.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_mf_rr2.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_mf_rr3.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_f_rr1.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_f_rr2.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb2_f_rr3.wav",
+   "rootMidi": 42,
+   "lowMidi": 41,
+   "highMidi": 43,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_p_rr1.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_p_rr2.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_p_rr3.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_mp_rr1.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_mp_rr2.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_mp_rr3.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_mf_rr1.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_mf_rr2.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_mf_rr3.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_f_rr1.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_f_rr2.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a2_f_rr3.wav",
+   "rootMidi": 45,
+   "lowMidi": 44,
+   "highMidi": 46,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_p_rr1.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_p_rr2.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_p_rr3.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_mp_rr1.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_mp_rr2.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_mp_rr3.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_mf_rr1.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_mf_rr2.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_mf_rr3.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_f_rr1.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_f_rr2.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c3_f_rr3.wav",
+   "rootMidi": 48,
+   "lowMidi": 47,
+   "highMidi": 49,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_p_rr1.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_p_rr2.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_p_rr3.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_mp_rr1.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_mp_rr2.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_mp_rr3.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_mf_rr1.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_mf_rr2.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_mf_rr3.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_f_rr1.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_f_rr2.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb3_f_rr3.wav",
+   "rootMidi": 51,
+   "lowMidi": 50,
+   "highMidi": 52,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_p_rr1.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_p_rr2.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_p_rr3.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_mp_rr1.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_mp_rr2.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_mp_rr3.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_mf_rr1.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_mf_rr2.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_mf_rr3.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_f_rr1.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_f_rr2.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb3_f_rr3.wav",
+   "rootMidi": 54,
+   "lowMidi": 53,
+   "highMidi": 55,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_p_rr1.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_p_rr2.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_p_rr3.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_mp_rr1.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_mp_rr2.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_mp_rr3.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_mf_rr1.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_mf_rr2.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_mf_rr3.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_f_rr1.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_f_rr2.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a3_f_rr3.wav",
+   "rootMidi": 57,
+   "lowMidi": 56,
+   "highMidi": 58,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_p_rr1.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_p_rr2.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_p_rr3.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_mp_rr1.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_mp_rr2.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_mp_rr3.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_mf_rr1.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_mf_rr2.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_mf_rr3.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_f_rr1.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_f_rr2.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c4_f_rr3.wav",
+   "rootMidi": 60,
+   "lowMidi": 59,
+   "highMidi": 61,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_p_rr1.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_p_rr2.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_p_rr3.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_mp_rr1.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_mp_rr2.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_mp_rr3.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_mf_rr1.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_mf_rr2.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_mf_rr3.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_f_rr1.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_f_rr2.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb4_f_rr3.wav",
+   "rootMidi": 63,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_p_rr1.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_p_rr2.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_p_rr3.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_mp_rr1.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_mp_rr2.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_mp_rr3.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_mf_rr1.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_mf_rr2.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_mf_rr3.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_f_rr1.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_f_rr2.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb4_f_rr3.wav",
+   "rootMidi": 66,
+   "lowMidi": 65,
+   "highMidi": 67,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_p_rr1.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_p_rr2.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_p_rr3.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_mp_rr1.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_mp_rr2.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_mp_rr3.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_mf_rr1.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_mf_rr2.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_mf_rr3.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_f_rr1.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_f_rr2.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a4_f_rr3.wav",
+   "rootMidi": 69,
+   "lowMidi": 68,
+   "highMidi": 70,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_p_rr1.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_p_rr2.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_p_rr3.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_mp_rr1.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_mp_rr2.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_mp_rr3.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_mf_rr1.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_mf_rr2.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_mf_rr3.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_f_rr1.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_f_rr2.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c5_f_rr3.wav",
+   "rootMidi": 72,
+   "lowMidi": 71,
+   "highMidi": 73,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_p_rr1.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_p_rr2.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_p_rr3.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_mp_rr1.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_mp_rr2.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_mp_rr3.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_mf_rr1.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_mf_rr2.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_mf_rr3.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_f_rr1.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_f_rr2.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/eb5_f_rr3.wav",
+   "rootMidi": 75,
+   "lowMidi": 74,
+   "highMidi": 76,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_p_rr1.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_p_rr2.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_p_rr3.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_mp_rr1.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_mp_rr2.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_mp_rr3.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_mf_rr1.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_mf_rr2.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_mf_rr3.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_f_rr1.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_f_rr2.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/gb5_f_rr3.wav",
+   "rootMidi": 78,
+   "lowMidi": 77,
+   "highMidi": 79,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_p_rr1.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_p_rr2.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_p_rr3.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_mp_rr1.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_mp_rr2.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_mp_rr3.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_mf_rr1.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_mf_rr2.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_mf_rr3.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_f_rr1.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_f_rr2.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/a5_f_rr3.wav",
+   "rootMidi": 81,
+   "lowMidi": 80,
+   "highMidi": 82,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_p_rr1.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_p_rr2.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_p_rr3.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_mp_rr1.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_mp_rr2.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_mp_rr3.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_mf_rr1.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_mf_rr2.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_mf_rr3.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_f_rr1.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_f_rr2.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/c6_f_rr3.wav",
+   "rootMidi": 84,
+   "lowMidi": 83,
+   "highMidi": 84,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_p_rr1.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_p_rr2.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_p_rr3.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.315,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_mp_rr1.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_mp_rr2.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_mp_rr3.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.3228,
+   "highVelocity": 0.6299,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_mf_rr1.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_mf_rr2.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_mf_rr3.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.6378,
+   "highVelocity": 0.9449,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_f_rr1.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_f_rr2.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  },
+  {
+   "path": "emily/d6_f_rr3.wav",
+   "rootMidi": 86,
+   "lowMidi": 85,
+   "highMidi": 89,
+   "release": 0.1,
+   "lowVelocity": 0.9528,
+   "highVelocity": 1.0,
+   "articulation": "pluck"
+  }
+ ],
+ "credit": "Karoryfer Samples emilyguitar, open source"
+}

@@ -1,0 +1,439 @@
+{
+  "instrument": "Martin HD28 \u2014 Jeff Learman",
+  "license": "CC0-1.0",
+  "sourceCommit": "7a9c478fe331f94f246d33332f0adedb25bbbe27",
+  "samples": [
+    {
+      "path": "MartinGM2_040__E2_1.wav",
+      "rootMidi": 40,
+      "lowMidi": 35,
+      "highMidi": 41,
+      "release": 0.5,
+      "lowVelocity": 0,
+      "highVelocity": 1
+    },
+    {
+      "path": "MartinGM2_043__G2_1.wav",
+      "rootMidi": 43,
+      "lowMidi": 42,
+      "highMidi": 44,
+      "release": 0.5,
+      "lowVelocity": 0,
+      "highVelocity": 1
+    },
+    {
+      "path": "MartinGM2_046_Bb2_1.wav",
+      "rootMidi": 46,
+      "lowMidi": 45,
+      "highMidi": 47,
+      "release": 0.5,
+      "lowVelocity": 0,
+      "highVelocity": 1
+    },
+    {
+      "path": "MartinGM2_049_Db3_1.wav",
+      "rootMidi": 49,
+      "lowMidi": 48,
+      "highMidi": 50,
+      "release": 0.4,
+      "lowVelocity": 0,
+      "highVelocity": 1
+    },
+    {
+      "path": "MartinGM2_052__E3_1.wav",
+      "rootMidi": 52,
+      "lowMidi": 51,
+      "highMidi": 53,
+      "release": 0.4,
+      "lowVelocity": 0,
+      "highVelocity": 1
+    },
+    {
+      "path": "MartinGM2_055__G3_1.wav",
+      "rootMidi": 55,
+      "lowMidi": 54,
+      "highMidi": 56,
+      "release": 0.4,
+      "lowVelocity": 0,
+      "highVelocity": 1
+    },
+    {
+      "path": "MartinGM2_058_Bb3_1.wav",
+      "rootMidi": 58,
+      "lowMidi": 57,
+      "highMidi": 59,
+      "release": 0.4,
+      "lowVelocity": 0,
+      "highVelocity": 1
+    },
+    {
+      "path": "MartinGM2_061_Db4_1.wav",
+      "rootMidi": 61,
+      "lowMidi": 60,
+      "highMidi": 62,
+      "release": 0.4,
+      "lowVelocity": 0,
+      "highVelocity": 1
+    },
+    {
+      "path": "MartinGM2_064__E4_1.wav",
+      "rootMidi": 64,
+      "lowMidi": 63,
+      "highMidi": 66,
+      "release": 0.3,
+      "lowVelocity": 0,
+      "highVelocity": 1
+    },
+    {
+      "path": "MartinGM2_068_Ab4_1.wav",
+      "rootMidi": 68,
+      "lowMidi": 67,
+      "highMidi": 88,
+      "release": 0.3,
+      "lowVelocity": 0,
+      "highVelocity": 1
+    },
+    {
+      "path": "expressive/db2_release_rr1_1.wav",
+      "rootMidi": 37,
+      "lowMidi": 35,
+      "highMidi": 38,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/db2_release_rr2_1.wav",
+      "rootMidi": 37,
+      "lowMidi": 35,
+      "highMidi": 38,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/e2_release_rr1_1.wav",
+      "rootMidi": 40,
+      "lowMidi": 39,
+      "highMidi": 41,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/e2_release_rr2_1.wav",
+      "rootMidi": 40,
+      "lowMidi": 39,
+      "highMidi": 41,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/gb2_release_rr1_1.wav",
+      "rootMidi": 42,
+      "lowMidi": 42,
+      "highMidi": 43,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/gb2_release_rr2_1.wav",
+      "rootMidi": 42,
+      "lowMidi": 42,
+      "highMidi": 43,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/a2_release_rr1_1.wav",
+      "rootMidi": 45,
+      "lowMidi": 44,
+      "highMidi": 46,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/a2_release_rr2_1.wav",
+      "rootMidi": 45,
+      "lowMidi": 44,
+      "highMidi": 46,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/c3_release_rr1_1.wav",
+      "rootMidi": 48,
+      "lowMidi": 47,
+      "highMidi": 49,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/c3_release_rr2_1.wav",
+      "rootMidi": 48,
+      "lowMidi": 47,
+      "highMidi": 49,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/eb3_release_rr1_1.wav",
+      "rootMidi": 51,
+      "lowMidi": 50,
+      "highMidi": 52,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/eb3_release_rr2_1.wav",
+      "rootMidi": 51,
+      "lowMidi": 50,
+      "highMidi": 52,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/gb3_release_rr1_1.wav",
+      "rootMidi": 54,
+      "lowMidi": 53,
+      "highMidi": 55,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/gb3_release_rr2_1.wav",
+      "rootMidi": 54,
+      "lowMidi": 53,
+      "highMidi": 55,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/a3_release_rr1_1.wav",
+      "rootMidi": 57,
+      "lowMidi": 56,
+      "highMidi": 58,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/a3_release_rr2_1.wav",
+      "rootMidi": 57,
+      "lowMidi": 56,
+      "highMidi": 58,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/c4_release_rr1_1.wav",
+      "rootMidi": 60,
+      "lowMidi": 59,
+      "highMidi": 61,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/c4_release_rr2_1.wav",
+      "rootMidi": 60,
+      "lowMidi": 59,
+      "highMidi": 61,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/eb4_release_rr1_1.wav",
+      "rootMidi": 63,
+      "lowMidi": 62,
+      "highMidi": 64,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/eb4_release_rr2_1.wav",
+      "rootMidi": 63,
+      "lowMidi": 62,
+      "highMidi": 64,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/gb4_release_rr1_1.wav",
+      "rootMidi": 66,
+      "lowMidi": 65,
+      "highMidi": 67,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/gb4_release_rr2_1.wav",
+      "rootMidi": 66,
+      "lowMidi": 65,
+      "highMidi": 67,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/a4_release_rr1_1.wav",
+      "rootMidi": 69,
+      "lowMidi": 68,
+      "highMidi": 70,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/a4_release_rr2_1.wav",
+      "rootMidi": 69,
+      "lowMidi": 68,
+      "highMidi": 70,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/c5_release_rr1_1.wav",
+      "rootMidi": 72,
+      "lowMidi": 71,
+      "highMidi": 73,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/c5_release_rr2_1.wav",
+      "rootMidi": 72,
+      "lowMidi": 71,
+      "highMidi": 73,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/eb5_release_rr1_1.wav",
+      "rootMidi": 75,
+      "lowMidi": 74,
+      "highMidi": 76,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/eb5_release_rr2_1.wav",
+      "rootMidi": 75,
+      "lowMidi": 74,
+      "highMidi": 76,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/gb5_release_rr1_1.wav",
+      "rootMidi": 78,
+      "lowMidi": 77,
+      "highMidi": 79,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/gb5_release_rr2_1.wav",
+      "rootMidi": 78,
+      "lowMidi": 77,
+      "highMidi": 79,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/a5_release_rr1_1.wav",
+      "rootMidi": 81,
+      "lowMidi": 80,
+      "highMidi": 82,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/a5_release_rr2_1.wav",
+      "rootMidi": 81,
+      "lowMidi": 80,
+      "highMidi": 82,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/c6_release_rr1_1.wav",
+      "rootMidi": 84,
+      "lowMidi": 83,
+      "highMidi": 88,
+      "roundRobin": 1,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/c6_release_rr2_1.wav",
+      "rootMidi": 84,
+      "lowMidi": 83,
+      "highMidi": 88,
+      "roundRobin": 2,
+      "release": 0.07,
+      "articulation": "release"
+    },
+    {
+      "path": "expressive/mute_strings1_rr1_1.wav",
+      "rootMidi": 60,
+      "lowMidi": 0,
+      "highMidi": 127,
+      "roundRobin": 1,
+      "release": 0.06,
+      "articulation": "mute"
+    },
+    {
+      "path": "expressive/gb3_release_rr1_1.wav",
+      "rootMidi": 54,
+      "lowMidi": 0,
+      "highMidi": 127,
+      "roundRobin": 1,
+      "release": 0.08,
+      "articulation": "noise"
+    },
+    {
+      "path": "expressive/mute_strings1_rr2_1.wav",
+      "rootMidi": 60,
+      "lowMidi": 0,
+      "highMidi": 127,
+      "roundRobin": 2,
+      "release": 0.06,
+      "articulation": "mute"
+    },
+    {
+      "path": "expressive/gb3_release_rr2_1.wav",
+      "rootMidi": 54,
+      "lowMidi": 0,
+      "highMidi": 127,
+      "roundRobin": 2,
+      "release": 0.08,
+      "articulation": "noise"
+    }
+  ]
+}

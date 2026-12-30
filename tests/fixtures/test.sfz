@@ -1,0 +1,4 @@
+// 迷你测试音色
+<group> ampeg_release=0.4
+<region> sample=test_c4.wav pitch_keycenter=60 lokey=58 hikey=61 lovel=0 hivel=127 seq_position=1 seq_length=2
+<region> sample=test_e4.wav pitch_keycenter=64 lokey=62 hikey=64 lovel=40 hivel=127 seq_position=2 seq_length=2

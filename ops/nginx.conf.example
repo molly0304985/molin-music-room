@@ -1,0 +1,13 @@
+# Within your HTTPS server block; certificate setup is deployment-specific.
+# Preserve the public Host and Origin. Never publish /control/ through this proxy.
+location = /guitar { return 302 /guitar/; }
+location /guitar/ {
+    proxy_pass http://127.0.0.1:3072;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+    proxy_read_timeout 75s;
+    client_max_body_size 64m;
+    proxy_buffering off;
+}

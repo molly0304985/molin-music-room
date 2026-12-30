@@ -1,0 +1,29 @@
+{
+ "instrument": "Test Tone —茉林",
+ "license": "CC0-1.0",
+ "samples": [
+  {
+   "path": "samples_out/test_c4.wav",
+   "rootMidi": 60,
+   "lowMidi": 58,
+   "highMidi": 61,
+   "release": 0.4,
+   "lowVelocity": 0.0,
+   "highVelocity": 1.0,
+   "roundRobin": 1,
+   "articulation": "pluck"
+  },
+  {
+   "path": "samples_out/test_e4.wav",
+   "rootMidi": 64,
+   "lowMidi": 62,
+   "highMidi": 64,
+   "release": 0.4,
+   "lowVelocity": 0.315,
+   "highVelocity": 1.0,
+   "roundRobin": 2,
+   "articulation": "pluck"
+  }
+ ],
+ "credit": "fixture"
+}

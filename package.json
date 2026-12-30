@@ -1,0 +1,16 @@
+{
+  "name": "stringhand",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "test:browser": "node tests/standalone-browser.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "playwright": "1.58.2"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0"
+}

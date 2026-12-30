@@ -1,0 +1,43 @@
+/* 歌集 · 茶室风(与琴房主页同源:米纸/墨/金) */
+body{background:linear-gradient(180deg,#f4edde 0%,#efe7d4 55%,#ebe1cb 100%)}
+main{max-width:920px}
+
+.hero{text-align:center;padding:38px 16px 6px}
+.hero .rule{width:64px;height:1px;background:linear-gradient(90deg,transparent,#b9a36b,transparent);margin:16px auto 12px}
+.hero h1{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",serif;font-weight:600;letter-spacing:.04em}
+.hero .dedication{opacity:.6;font-size:.85rem;margin-top:8px}
+.hero .kicker{font-size:.72rem;letter-spacing:.35em;opacity:.55;margin-top:4px}
+
+#album-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(390px,1fr));gap:14px;margin-top:22px}
+@media (max-width:480px){#album-list{grid-template-columns:1fr}}
+
+.album-card{position:relative;background:rgba(255,252,245,.92);border:1px solid #ded0b2;border-radius:12px;padding:16px 18px 12px;box-shadow:0 1px 0 rgba(120,100,60,.07),0 6px 18px -14px rgba(90,70,30,.25);transition:.16s}
+.album-card:hover{transform:translateY(-2px);border-color:#c9b583}
+.album-card.starred{border-color:#b9a36b;background:linear-gradient(180deg,#fffdf4,#faf4e2);box-shadow:0 1px 0 rgba(160,130,60,.12),0 8px 22px -14px rgba(120,90,20,.35)}
+
+.album-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.album-card h2{margin:0;font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",serif;font-size:1.12rem;font-weight:600;color:#2a2418;overflow-wrap:anywhere}
+.album-date{font-variant-numeric:tabular-nums;color:#a08c54;font-size:.8rem;white-space:nowrap}
+
+.album-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:.55rem 0 .5rem}
+.badge{font-size:.72rem;padding:2px 8px;border-radius:999px;border:1px solid #d8c99b;background:#faf5e6;color:#6d5c2e}
+.badge.voice{background:#f3e8f0;border-color:#d8b8cc;color:#7a4d68}
+.badge.dim{background:transparent;border-color:#e2d7bd;color:#9a8a60}
+.badge.pending{background:#f6e8e4;border-color:#dcc0b4;color:#8a5040}
+
+.album-card audio{width:100%;height:38px;margin-top:2px;border-radius:8px;background:#f7f2e6;outline:none}
+
+.album-row{display:flex;gap:6px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.album-title{flex:1;min-width:9rem;padding:.32rem .6rem;border:1px solid #ddd0b2;border-radius:8px;background:#fffdf6;color:#3a3222;font:inherit;font-size:.88rem}
+.album-title:focus{outline:none;border-color:#b9a36b}
+.album-title[data-saved="1"]{border-color:#8fae7c;color:#4c6a3c}
+.album-btn{padding:.32rem .7rem;border-radius:8px;border:1px solid #d8caa5;background:#fbf7ec;color:#5a4c28;cursor:pointer;font:inherit;font-size:.82rem;transition:.14s}
+.album-btn:hover{border-color:#b9a36b;color:#8a6f1f}
+.album-btn.dl{text-decoration:none;display:inline-block}
+.album-btn.pin.starred{background:#fdf6dd;border-color:#b9a36b;color:#8a6f1f}
+.album-btn.del{margin-left:auto;background:transparent;border-color:transparent;color:#b09878}
+.album-btn.del:hover{color:#a33c2c;border-color:#e0c4b8;background:#faf0ea}
+.album-btn.del.armed{background:#a33c2c;border-color:#a33c2c;color:#fff;font-weight:600}
+.album-empty{grid-column:1/-1;text-align:center;padding:30px 0;opacity:.6}
+a.back-home{display:inline-block;margin-top:22px;color:#6d5c2e}
+#status{text-align:center;margin-top:26px;opacity:.7}

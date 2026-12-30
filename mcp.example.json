@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "guitar": {
+      "command": "/absolute/path/to/.venv/bin/python",
+      "args": [
+        "/absolute/path/to/stringhand/backend/mcp_client.py"
+      ],
+      "env": {
+        "GUITAR_CONTROL_URL": "http://localhost:3072",
+        "GUITAR_CONTROL_KEY": "YOUR_SEPARATE_CONTROL_KEY"
+      }
+    }
+  }
+}

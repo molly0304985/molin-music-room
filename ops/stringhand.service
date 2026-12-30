@@ -1,0 +1,14 @@
+[Unit]
+Description=Stringhand
+After=network.target
+[Service]
+User=guitar
+WorkingDirectory=/opt/stringhand
+EnvironmentFile=/opt/stringhand/.env
+ExecStart=/opt/stringhand/.venv/bin/python backend/server.py
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

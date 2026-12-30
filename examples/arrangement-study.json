@@ -1,0 +1,72 @@
+{
+  "id": "arrangement-study",
+  "title": "Arrangement study",
+  "key": "D",
+  "bpm": 96,
+  "timeSignature": [
+    4,
+    4
+  ],
+  "capo": 2,
+  "arrangement": {
+    "bass_motion": "pedal",
+    "upper_motion": "open_resonance",
+    "density": 0.55,
+    "melody": [
+      {
+        "bar": 0,
+        "beat": 0,
+        "dur": 2,
+        "pitch": "F#4"
+      },
+      {
+        "bar": 0,
+        "beat": 2.5,
+        "dur": 1.5,
+        "pitch": "A4",
+        "phrase_accent": 1.2
+      },
+      {
+        "bar": 1,
+        "beat": 0,
+        "dur": 4,
+        "pitch": "G4"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "a",
+      "name": "Study",
+      "mode": "instrumental",
+      "startBar": 0,
+      "endBar": 1
+    }
+  ],
+  "bars": [
+    {
+      "index": 0,
+      "sectionId": "a",
+      "phraseIndex": 0,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sectionId": "a",
+      "phraseIndex": 0,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    }
+  ]
+}

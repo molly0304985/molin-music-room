@@ -1,0 +1,1400 @@
+{
+  "id": "midautumn-original",
+  "title": "月下，慢慢唱",
+  "bpm": 84,
+  "key": "G",
+  "timeSignature": [
+    4,
+    4
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "name": "前奏",
+      "startBar": 0,
+      "endBar": 3
+    },
+    {
+      "id": "verse1",
+      "name": "第一段",
+      "startBar": 4,
+      "endBar": 27
+    },
+    {
+      "id": "chorus1",
+      "name": "副歌",
+      "startBar": 28,
+      "endBar": 51
+    },
+    {
+      "id": "interlude",
+      "name": "间奏",
+      "startBar": 52,
+      "endBar": 59
+    },
+    {
+      "id": "verse2",
+      "name": "第二段",
+      "startBar": 60,
+      "endBar": 83
+    },
+    {
+      "id": "chorus2",
+      "name": "再唱一次",
+      "startBar": 84,
+      "endBar": 107
+    },
+    {
+      "id": "outro",
+      "name": "尾声",
+      "startBar": 108,
+      "endBar": 111
+    }
+  ],
+  "bars": [
+    {
+      "index": 0,
+      "sectionId": "intro",
+      "phraseIndex": 0,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sectionId": "intro",
+      "phraseIndex": 0,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sectionId": "intro",
+      "phraseIndex": 0,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sectionId": "intro",
+      "phraseIndex": 0,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sectionId": "verse1",
+      "phraseIndex": 1,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sectionId": "verse1",
+      "phraseIndex": 1,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sectionId": "verse1",
+      "phraseIndex": 1,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sectionId": "verse1",
+      "phraseIndex": 1,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sectionId": "verse1",
+      "phraseIndex": 2,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sectionId": "verse1",
+      "phraseIndex": 2,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sectionId": "verse1",
+      "phraseIndex": 2,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sectionId": "verse1",
+      "phraseIndex": 2,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sectionId": "verse1",
+      "phraseIndex": 3,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sectionId": "verse1",
+      "phraseIndex": 3,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sectionId": "verse1",
+      "phraseIndex": 3,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sectionId": "verse1",
+      "phraseIndex": 3,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "sectionId": "verse1",
+      "phraseIndex": 4,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sectionId": "verse1",
+      "phraseIndex": 4,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "sectionId": "verse1",
+      "phraseIndex": 4,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sectionId": "verse1",
+      "phraseIndex": 4,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "sectionId": "verse1",
+      "phraseIndex": 5,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "sectionId": "verse1",
+      "phraseIndex": 5,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "sectionId": "verse1",
+      "phraseIndex": 5,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "sectionId": "verse1",
+      "phraseIndex": 5,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "sectionId": "verse1",
+      "phraseIndex": 6,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "sectionId": "verse1",
+      "phraseIndex": 6,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "sectionId": "verse1",
+      "phraseIndex": 6,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "sectionId": "verse1",
+      "phraseIndex": 6,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "sectionId": "chorus1",
+      "phraseIndex": 7,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "sectionId": "chorus1",
+      "phraseIndex": 7,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "sectionId": "chorus1",
+      "phraseIndex": 7,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "sectionId": "chorus1",
+      "phraseIndex": 7,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "sectionId": "chorus1",
+      "phraseIndex": 8,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "sectionId": "chorus1",
+      "phraseIndex": 8,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "sectionId": "chorus1",
+      "phraseIndex": 8,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "sectionId": "chorus1",
+      "phraseIndex": 8,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "sectionId": "chorus1",
+      "phraseIndex": 9,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "sectionId": "chorus1",
+      "phraseIndex": 9,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "sectionId": "chorus1",
+      "phraseIndex": 9,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "sectionId": "chorus1",
+      "phraseIndex": 9,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "sectionId": "chorus1",
+      "phraseIndex": 10,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "sectionId": "chorus1",
+      "phraseIndex": 10,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "sectionId": "chorus1",
+      "phraseIndex": 10,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "sectionId": "chorus1",
+      "phraseIndex": 10,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "sectionId": "chorus1",
+      "phraseIndex": 11,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "sectionId": "chorus1",
+      "phraseIndex": 11,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "sectionId": "chorus1",
+      "phraseIndex": 11,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "sectionId": "chorus1",
+      "phraseIndex": 11,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "sectionId": "chorus1",
+      "phraseIndex": 12,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "sectionId": "chorus1",
+      "phraseIndex": 12,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "sectionId": "chorus1",
+      "phraseIndex": 12,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "sectionId": "chorus1",
+      "phraseIndex": 12,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "sectionId": "interlude",
+      "phraseIndex": 13,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "sectionId": "interlude",
+      "phraseIndex": 13,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "sectionId": "interlude",
+      "phraseIndex": 13,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "sectionId": "interlude",
+      "phraseIndex": 13,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "sectionId": "interlude",
+      "phraseIndex": 14,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "sectionId": "interlude",
+      "phraseIndex": 14,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "sectionId": "interlude",
+      "phraseIndex": 14,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "sectionId": "interlude",
+      "phraseIndex": 14,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "sectionId": "verse2",
+      "phraseIndex": 15,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "sectionId": "verse2",
+      "phraseIndex": 15,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "sectionId": "verse2",
+      "phraseIndex": 15,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "sectionId": "verse2",
+      "phraseIndex": 15,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "sectionId": "verse2",
+      "phraseIndex": 16,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "sectionId": "verse2",
+      "phraseIndex": 16,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "sectionId": "verse2",
+      "phraseIndex": 16,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "sectionId": "verse2",
+      "phraseIndex": 16,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "sectionId": "verse2",
+      "phraseIndex": 17,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "sectionId": "verse2",
+      "phraseIndex": 17,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "sectionId": "verse2",
+      "phraseIndex": 17,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "sectionId": "verse2",
+      "phraseIndex": 17,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "sectionId": "verse2",
+      "phraseIndex": 18,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "sectionId": "verse2",
+      "phraseIndex": 18,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "sectionId": "verse2",
+      "phraseIndex": 18,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "sectionId": "verse2",
+      "phraseIndex": 18,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "sectionId": "verse2",
+      "phraseIndex": 19,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "sectionId": "verse2",
+      "phraseIndex": 19,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "sectionId": "verse2",
+      "phraseIndex": 19,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "sectionId": "verse2",
+      "phraseIndex": 19,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "sectionId": "verse2",
+      "phraseIndex": 20,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "sectionId": "verse2",
+      "phraseIndex": 20,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "sectionId": "verse2",
+      "phraseIndex": 20,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "sectionId": "verse2",
+      "phraseIndex": 20,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "sectionId": "chorus2",
+      "phraseIndex": 21,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "sectionId": "chorus2",
+      "phraseIndex": 21,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "sectionId": "chorus2",
+      "phraseIndex": 21,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "sectionId": "chorus2",
+      "phraseIndex": 21,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "sectionId": "chorus2",
+      "phraseIndex": 22,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "sectionId": "chorus2",
+      "phraseIndex": 22,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "sectionId": "chorus2",
+      "phraseIndex": 22,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "sectionId": "chorus2",
+      "phraseIndex": 22,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "sectionId": "chorus2",
+      "phraseIndex": 23,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "sectionId": "chorus2",
+      "phraseIndex": 23,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "sectionId": "chorus2",
+      "phraseIndex": 23,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "sectionId": "chorus2",
+      "phraseIndex": 23,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "sectionId": "chorus2",
+      "phraseIndex": 24,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "sectionId": "chorus2",
+      "phraseIndex": 24,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "sectionId": "chorus2",
+      "phraseIndex": 24,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "sectionId": "chorus2",
+      "phraseIndex": 24,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "sectionId": "chorus2",
+      "phraseIndex": 25,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "sectionId": "chorus2",
+      "phraseIndex": 25,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "sectionId": "chorus2",
+      "phraseIndex": 25,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "sectionId": "chorus2",
+      "phraseIndex": 25,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "sectionId": "chorus2",
+      "phraseIndex": 26,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "sectionId": "chorus2",
+      "phraseIndex": 26,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "sectionId": "chorus2",
+      "phraseIndex": 26,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "sectionId": "chorus2",
+      "phraseIndex": 26,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "sectionId": "outro",
+      "phraseIndex": 27,
+      "chords": [
+        {
+          "chord": "G",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "sectionId": "outro",
+      "phraseIndex": 27,
+      "chords": [
+        {
+          "chord": "Em7",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "sectionId": "outro",
+      "phraseIndex": 27,
+      "chords": [
+        {
+          "chord": "Cadd9",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "sectionId": "outro",
+      "phraseIndex": 27,
+      "chords": [
+        {
+          "chord": "D",
+          "beatStart": 0,
+          "beatLength": 4
+        }
+      ]
+    }
+  ]
+}

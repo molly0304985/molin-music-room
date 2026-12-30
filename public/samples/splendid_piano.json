@@ -1,0 +1,2427 @@
+{
+ "instrument": "Splendid Grand Piano — Steinway (AKAI, public domain)",
+ "license": "CC0-1.0",
+ "samples": [
+  {
+   "path": "splendid/PP B-1.flac",
+   "rootMidi": 23,
+   "lowMidi": 21,
+   "highMidi": 24,
+   "release": 0.6,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP D#0.flac",
+   "rootMidi": 27,
+   "lowMidi": 25,
+   "highMidi": 27,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP F0.flac",
+   "rootMidi": 29,
+   "lowMidi": 28,
+   "highMidi": 30,
+   "release": 0.4,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP G0.flac",
+   "rootMidi": 31,
+   "lowMidi": 31,
+   "highMidi": 32,
+   "release": 0.3,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP A0.flac",
+   "rootMidi": 33,
+   "lowMidi": 33,
+   "highMidi": 34,
+   "release": 0.2,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP B0.flac",
+   "rootMidi": 35,
+   "lowMidi": 35,
+   "highMidi": 35,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP C#1.flac",
+   "rootMidi": 37,
+   "lowMidi": 36,
+   "highMidi": 37,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP D1.flac",
+   "rootMidi": 38,
+   "lowMidi": 38,
+   "highMidi": 39,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP E1.flac",
+   "rootMidi": 40,
+   "lowMidi": 40,
+   "highMidi": 40,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP F1.flac",
+   "rootMidi": 41,
+   "lowMidi": 41,
+   "highMidi": 41,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP G1.flac",
+   "rootMidi": 43,
+   "lowMidi": 42,
+   "highMidi": 44,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP A1.flac",
+   "rootMidi": 45,
+   "lowMidi": 45,
+   "highMidi": 46,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP B1.flac",
+   "rootMidi": 47,
+   "lowMidi": 47,
+   "highMidi": 47,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP C2.flac",
+   "rootMidi": 48,
+   "lowMidi": 48,
+   "highMidi": 49,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP D2.flac",
+   "rootMidi": 50,
+   "lowMidi": 50,
+   "highMidi": 50,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP E2.flac",
+   "rootMidi": 52,
+   "lowMidi": 51,
+   "highMidi": 52,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP F2.flac",
+   "rootMidi": 53,
+   "lowMidi": 53,
+   "highMidi": 54,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP G2.flac",
+   "rootMidi": 55,
+   "lowMidi": 55,
+   "highMidi": 55,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP G#2.flac",
+   "rootMidi": 56,
+   "lowMidi": 56,
+   "highMidi": 56,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP A2.flac",
+   "rootMidi": 57,
+   "lowMidi": 57,
+   "highMidi": 57,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP A#2.flac",
+   "rootMidi": 58,
+   "lowMidi": 58,
+   "highMidi": 58,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP B2.flac",
+   "rootMidi": 59,
+   "lowMidi": 59,
+   "highMidi": 59,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP C3.flac",
+   "rootMidi": 60,
+   "lowMidi": 60,
+   "highMidi": 61,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP D3.flac",
+   "rootMidi": 62,
+   "lowMidi": 62,
+   "highMidi": 63,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP E3.flac",
+   "rootMidi": 64,
+   "lowMidi": 64,
+   "highMidi": 64,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP F3.flac",
+   "rootMidi": 65,
+   "lowMidi": 65,
+   "highMidi": 66,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP G3.flac",
+   "rootMidi": 67,
+   "lowMidi": 67,
+   "highMidi": 68,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP A3.flac",
+   "rootMidi": 69,
+   "lowMidi": 69,
+   "highMidi": 69,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP B3.flac",
+   "rootMidi": 71,
+   "lowMidi": 70,
+   "highMidi": 71,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP C4.flac",
+   "rootMidi": 72,
+   "lowMidi": 72,
+   "highMidi": 73,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP D4.flac",
+   "rootMidi": 74,
+   "lowMidi": 74,
+   "highMidi": 75,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP E4.flac",
+   "rootMidi": 76,
+   "lowMidi": 76,
+   "highMidi": 76,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP F4.flac",
+   "rootMidi": 77,
+   "lowMidi": 77,
+   "highMidi": 78,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP G4.flac",
+   "rootMidi": 79,
+   "lowMidi": 79,
+   "highMidi": 79,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP G#4.flac",
+   "rootMidi": 80,
+   "lowMidi": 80,
+   "highMidi": 80,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP A4.flac",
+   "rootMidi": 81,
+   "lowMidi": 81,
+   "highMidi": 81,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP A#4.flac",
+   "rootMidi": 82,
+   "lowMidi": 82,
+   "highMidi": 82,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP B4.flac",
+   "rootMidi": 83,
+   "lowMidi": 83,
+   "highMidi": 83,
+   "release": 0.5,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP C#5.flac",
+   "rootMidi": 85,
+   "lowMidi": 84,
+   "highMidi": 85,
+   "release": 0.1,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP D5.flac",
+   "rootMidi": 86,
+   "lowMidi": 86,
+   "highMidi": 86,
+   "release": 0.2,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP D#5.flac",
+   "rootMidi": 87,
+   "lowMidi": 87,
+   "highMidi": 87,
+   "release": 0.3,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP F5.flac",
+   "rootMidi": 89,
+   "lowMidi": 88,
+   "highMidi": 89,
+   "release": 0.4,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP F#5.flac",
+   "rootMidi": 90,
+   "lowMidi": 90,
+   "highMidi": 90,
+   "release": 0.6,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP G5.flac",
+   "rootMidi": 91,
+   "lowMidi": 91,
+   "highMidi": 91,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP G#5.flac",
+   "rootMidi": 92,
+   "lowMidi": 92,
+   "highMidi": 92,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP A5.flac",
+   "rootMidi": 93,
+   "lowMidi": 93,
+   "highMidi": 93,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP A#5.flac",
+   "rootMidi": 94,
+   "lowMidi": 94,
+   "highMidi": 94,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP B5.flac",
+   "rootMidi": 95,
+   "lowMidi": 95,
+   "highMidi": 95,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP C6.flac",
+   "rootMidi": 96,
+   "lowMidi": 96,
+   "highMidi": 96,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP C#6.flac",
+   "rootMidi": 97,
+   "lowMidi": 97,
+   "highMidi": 97,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP D6.flac",
+   "rootMidi": 98,
+   "lowMidi": 98,
+   "highMidi": 98,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP D#6.flac",
+   "rootMidi": 99,
+   "lowMidi": 99,
+   "highMidi": 99,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP E6.flac",
+   "rootMidi": 100,
+   "lowMidi": 100,
+   "highMidi": 100,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP F6.flac",
+   "rootMidi": 101,
+   "lowMidi": 101,
+   "highMidi": 101,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP F#6.flac",
+   "rootMidi": 102,
+   "lowMidi": 102,
+   "highMidi": 102,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP G6.flac",
+   "rootMidi": 103,
+   "lowMidi": 103,
+   "highMidi": 103,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP G#6.flac",
+   "rootMidi": 104,
+   "lowMidi": 104,
+   "highMidi": 104,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP A6.flac",
+   "rootMidi": 105,
+   "lowMidi": 105,
+   "highMidi": 105,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP A#6.flac",
+   "rootMidi": 106,
+   "lowMidi": 106,
+   "highMidi": 106,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP B6.flac",
+   "rootMidi": 107,
+   "lowMidi": 107,
+   "highMidi": 107,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP C7.flac",
+   "rootMidi": 108,
+   "lowMidi": 108,
+   "highMidi": 108,
+   "release": 10.0,
+   "lowVelocity": 0.0,
+   "highVelocity": 0.5276,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp B-1.flac",
+   "rootMidi": 23,
+   "lowMidi": 21,
+   "highMidi": 24,
+   "release": 0.6,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp D#0.flac",
+   "rootMidi": 27,
+   "lowMidi": 25,
+   "highMidi": 27,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp F0.flac",
+   "rootMidi": 29,
+   "lowMidi": 28,
+   "highMidi": 30,
+   "release": 0.4,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp G0.flac",
+   "rootMidi": 31,
+   "lowMidi": 31,
+   "highMidi": 32,
+   "release": 0.3,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp A0.flac",
+   "rootMidi": 33,
+   "lowMidi": 33,
+   "highMidi": 34,
+   "release": 0.2,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp B0.flac",
+   "rootMidi": 35,
+   "lowMidi": 35,
+   "highMidi": 35,
+   "release": 0.1,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp C#1.flac",
+   "rootMidi": 37,
+   "lowMidi": 36,
+   "highMidi": 37,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp D1.flac",
+   "rootMidi": 38,
+   "lowMidi": 38,
+   "highMidi": 39,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp E1.flac",
+   "rootMidi": 40,
+   "lowMidi": 40,
+   "highMidi": 40,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp F1.flac",
+   "rootMidi": 41,
+   "lowMidi": 41,
+   "highMidi": 41,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp G1.flac",
+   "rootMidi": 43,
+   "lowMidi": 42,
+   "highMidi": 44,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp A1.flac",
+   "rootMidi": 45,
+   "lowMidi": 45,
+   "highMidi": 46,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp B1.flac",
+   "rootMidi": 47,
+   "lowMidi": 47,
+   "highMidi": 47,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp C2.flac",
+   "rootMidi": 48,
+   "lowMidi": 48,
+   "highMidi": 49,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp D2.flac",
+   "rootMidi": 50,
+   "lowMidi": 50,
+   "highMidi": 50,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp E2.flac",
+   "rootMidi": 52,
+   "lowMidi": 51,
+   "highMidi": 52,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp F2.flac",
+   "rootMidi": 53,
+   "lowMidi": 53,
+   "highMidi": 54,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp G2.flac",
+   "rootMidi": 55,
+   "lowMidi": 55,
+   "highMidi": 55,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp G#2.flac",
+   "rootMidi": 56,
+   "lowMidi": 56,
+   "highMidi": 56,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp A2.flac",
+   "rootMidi": 57,
+   "lowMidi": 57,
+   "highMidi": 57,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp A#2.flac",
+   "rootMidi": 58,
+   "lowMidi": 58,
+   "highMidi": 58,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp B2.flac",
+   "rootMidi": 59,
+   "lowMidi": 59,
+   "highMidi": 59,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp C3.flac",
+   "rootMidi": 60,
+   "lowMidi": 60,
+   "highMidi": 61,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp D3.flac",
+   "rootMidi": 62,
+   "lowMidi": 62,
+   "highMidi": 63,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp E3.flac",
+   "rootMidi": 64,
+   "lowMidi": 64,
+   "highMidi": 64,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp F3.flac",
+   "rootMidi": 65,
+   "lowMidi": 65,
+   "highMidi": 66,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp G3.flac",
+   "rootMidi": 67,
+   "lowMidi": 67,
+   "highMidi": 68,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp A3.flac",
+   "rootMidi": 69,
+   "lowMidi": 69,
+   "highMidi": 69,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp B3.flac",
+   "rootMidi": 71,
+   "lowMidi": 70,
+   "highMidi": 71,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp C4.flac",
+   "rootMidi": 72,
+   "lowMidi": 72,
+   "highMidi": 73,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp D4.flac",
+   "rootMidi": 74,
+   "lowMidi": 74,
+   "highMidi": 75,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp E4.flac",
+   "rootMidi": 76,
+   "lowMidi": 76,
+   "highMidi": 76,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp F4.flac",
+   "rootMidi": 77,
+   "lowMidi": 77,
+   "highMidi": 78,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp G4.flac",
+   "rootMidi": 79,
+   "lowMidi": 79,
+   "highMidi": 79,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp G#4.flac",
+   "rootMidi": 80,
+   "lowMidi": 80,
+   "highMidi": 80,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp A4.flac",
+   "rootMidi": 81,
+   "lowMidi": 81,
+   "highMidi": 81,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp A#4.flac",
+   "rootMidi": 82,
+   "lowMidi": 82,
+   "highMidi": 82,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp B4.flac",
+   "rootMidi": 83,
+   "lowMidi": 83,
+   "highMidi": 83,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp C#5.flac",
+   "rootMidi": 85,
+   "lowMidi": 84,
+   "highMidi": 85,
+   "release": 0.1,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp D5.flac",
+   "rootMidi": 86,
+   "lowMidi": 86,
+   "highMidi": 86,
+   "release": 0.2,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp D#5.flac",
+   "rootMidi": 87,
+   "lowMidi": 87,
+   "highMidi": 87,
+   "release": 0.3,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp E5.flac",
+   "rootMidi": 88,
+   "lowMidi": 88,
+   "highMidi": 88,
+   "release": 0.4,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp F5.flac",
+   "rootMidi": 89,
+   "lowMidi": 89,
+   "highMidi": 89,
+   "release": 0.5,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp F#5.flac",
+   "rootMidi": 90,
+   "lowMidi": 90,
+   "highMidi": 90,
+   "release": 0.6,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp G5.flac",
+   "rootMidi": 91,
+   "lowMidi": 91,
+   "highMidi": 91,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp G#5.flac",
+   "rootMidi": 92,
+   "lowMidi": 92,
+   "highMidi": 92,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp A5.flac",
+   "rootMidi": 93,
+   "lowMidi": 93,
+   "highMidi": 93,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp A#5.flac",
+   "rootMidi": 94,
+   "lowMidi": 94,
+   "highMidi": 94,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp B5.flac",
+   "rootMidi": 95,
+   "lowMidi": 95,
+   "highMidi": 95,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp C6.flac",
+   "rootMidi": 96,
+   "lowMidi": 96,
+   "highMidi": 96,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp C#6.flac",
+   "rootMidi": 97,
+   "lowMidi": 97,
+   "highMidi": 97,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp D6.flac",
+   "rootMidi": 98,
+   "lowMidi": 98,
+   "highMidi": 98,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp D#6.flac",
+   "rootMidi": 99,
+   "lowMidi": 99,
+   "highMidi": 99,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP E6.flac",
+   "rootMidi": 100,
+   "lowMidi": 100,
+   "highMidi": 100,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp F6.flac",
+   "rootMidi": 101,
+   "lowMidi": 101,
+   "highMidi": 101,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp F#6.flac",
+   "rootMidi": 102,
+   "lowMidi": 102,
+   "highMidi": 102,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp G6.flac",
+   "rootMidi": 103,
+   "lowMidi": 103,
+   "highMidi": 103,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp G#6.flac",
+   "rootMidi": 104,
+   "lowMidi": 104,
+   "highMidi": 104,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp A6.flac",
+   "rootMidi": 105,
+   "lowMidi": 105,
+   "highMidi": 105,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mp A#6.flac",
+   "rootMidi": 106,
+   "lowMidi": 106,
+   "highMidi": 106,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP B6.flac",
+   "rootMidi": 107,
+   "lowMidi": 107,
+   "highMidi": 107,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/PP C7.flac",
+   "rootMidi": 108,
+   "lowMidi": 108,
+   "highMidi": 108,
+   "release": 10.0,
+   "lowVelocity": 0.5276,
+   "highVelocity": 0.6693,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf B-1.flac",
+   "rootMidi": 23,
+   "lowMidi": 21,
+   "highMidi": 24,
+   "release": 0.6,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf D#0.flac",
+   "rootMidi": 27,
+   "lowMidi": 25,
+   "highMidi": 27,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf F0.flac",
+   "rootMidi": 29,
+   "lowMidi": 28,
+   "highMidi": 30,
+   "release": 0.4,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf G0.flac",
+   "rootMidi": 31,
+   "lowMidi": 31,
+   "highMidi": 32,
+   "release": 0.3,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf A0.flac",
+   "rootMidi": 33,
+   "lowMidi": 33,
+   "highMidi": 34,
+   "release": 0.2,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf B0.flac",
+   "rootMidi": 35,
+   "lowMidi": 35,
+   "highMidi": 35,
+   "release": 0.1,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF C#1.flac",
+   "rootMidi": 37,
+   "lowMidi": 36,
+   "highMidi": 37,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF D1.flac",
+   "rootMidi": 38,
+   "lowMidi": 38,
+   "highMidi": 39,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF E1.flac",
+   "rootMidi": 40,
+   "lowMidi": 40,
+   "highMidi": 40,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF F1.flac",
+   "rootMidi": 41,
+   "lowMidi": 41,
+   "highMidi": 41,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF G1.flac",
+   "rootMidi": 43,
+   "lowMidi": 42,
+   "highMidi": 44,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF A1.flac",
+   "rootMidi": 45,
+   "lowMidi": 45,
+   "highMidi": 46,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF B1.flac",
+   "rootMidi": 47,
+   "lowMidi": 47,
+   "highMidi": 47,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF C2.flac",
+   "rootMidi": 48,
+   "lowMidi": 48,
+   "highMidi": 49,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF D2.flac",
+   "rootMidi": 50,
+   "lowMidi": 50,
+   "highMidi": 50,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF E2.flac",
+   "rootMidi": 52,
+   "lowMidi": 51,
+   "highMidi": 52,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF F2.flac",
+   "rootMidi": 53,
+   "lowMidi": 53,
+   "highMidi": 54,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF G2.flac",
+   "rootMidi": 55,
+   "lowMidi": 55,
+   "highMidi": 55,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF G#2.flac",
+   "rootMidi": 56,
+   "lowMidi": 56,
+   "highMidi": 56,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF A2.flac",
+   "rootMidi": 57,
+   "lowMidi": 57,
+   "highMidi": 57,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF A#2.flac",
+   "rootMidi": 58,
+   "lowMidi": 58,
+   "highMidi": 58,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF B2.flac",
+   "rootMidi": 59,
+   "lowMidi": 59,
+   "highMidi": 59,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF C3.flac",
+   "rootMidi": 60,
+   "lowMidi": 60,
+   "highMidi": 61,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF D3.flac",
+   "rootMidi": 62,
+   "lowMidi": 62,
+   "highMidi": 63,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF E3.flac",
+   "rootMidi": 64,
+   "lowMidi": 64,
+   "highMidi": 64,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF F3.flac",
+   "rootMidi": 65,
+   "lowMidi": 65,
+   "highMidi": 66,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF G3.flac",
+   "rootMidi": 67,
+   "lowMidi": 67,
+   "highMidi": 68,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF A3.flac",
+   "rootMidi": 69,
+   "lowMidi": 69,
+   "highMidi": 69,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF B3.flac",
+   "rootMidi": 71,
+   "lowMidi": 70,
+   "highMidi": 71,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/MF C4.flac",
+   "rootMidi": 72,
+   "lowMidi": 72,
+   "highMidi": 73,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf D4.flac",
+   "rootMidi": 74,
+   "lowMidi": 74,
+   "highMidi": 75,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf E4.flac",
+   "rootMidi": 76,
+   "lowMidi": 76,
+   "highMidi": 76,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf F4.flac",
+   "rootMidi": 77,
+   "lowMidi": 77,
+   "highMidi": 78,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf G4.flac",
+   "rootMidi": 79,
+   "lowMidi": 79,
+   "highMidi": 79,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf G#4.flac",
+   "rootMidi": 80,
+   "lowMidi": 80,
+   "highMidi": 80,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf A4.flac",
+   "rootMidi": 81,
+   "lowMidi": 81,
+   "highMidi": 81,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf A#4.flac",
+   "rootMidi": 82,
+   "lowMidi": 82,
+   "highMidi": 82,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf B4.flac",
+   "rootMidi": 83,
+   "lowMidi": 83,
+   "highMidi": 83,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf C#5.flac",
+   "rootMidi": 85,
+   "lowMidi": 84,
+   "highMidi": 85,
+   "release": 0.1,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf D5.flac",
+   "rootMidi": 86,
+   "lowMidi": 86,
+   "highMidi": 86,
+   "release": 0.2,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf D#5.flac",
+   "rootMidi": 87,
+   "lowMidi": 87,
+   "highMidi": 87,
+   "release": 0.3,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf E5.flac",
+   "rootMidi": 88,
+   "lowMidi": 88,
+   "highMidi": 88,
+   "release": 0.4,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf F5.flac",
+   "rootMidi": 89,
+   "lowMidi": 89,
+   "highMidi": 89,
+   "release": 0.5,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf F#5.flac",
+   "rootMidi": 90,
+   "lowMidi": 90,
+   "highMidi": 90,
+   "release": 0.6,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf G5.flac",
+   "rootMidi": 91,
+   "lowMidi": 91,
+   "highMidi": 91,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf G#5.flac",
+   "rootMidi": 92,
+   "lowMidi": 92,
+   "highMidi": 92,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf A5.flac",
+   "rootMidi": 93,
+   "lowMidi": 93,
+   "highMidi": 93,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf A#5.flac",
+   "rootMidi": 94,
+   "lowMidi": 94,
+   "highMidi": 94,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf B5.flac",
+   "rootMidi": 95,
+   "lowMidi": 95,
+   "highMidi": 95,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf C6.flac",
+   "rootMidi": 96,
+   "lowMidi": 96,
+   "highMidi": 96,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf C#6.flac",
+   "rootMidi": 97,
+   "lowMidi": 97,
+   "highMidi": 97,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf D6.flac",
+   "rootMidi": 98,
+   "lowMidi": 98,
+   "highMidi": 98,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf D#6.flac",
+   "rootMidi": 99,
+   "lowMidi": 99,
+   "highMidi": 99,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf E6.flac",
+   "rootMidi": 100,
+   "lowMidi": 100,
+   "highMidi": 100,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf F6.flac",
+   "rootMidi": 101,
+   "lowMidi": 101,
+   "highMidi": 101,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf F#6.flac",
+   "rootMidi": 102,
+   "lowMidi": 102,
+   "highMidi": 102,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf G6.flac",
+   "rootMidi": 103,
+   "lowMidi": 103,
+   "highMidi": 103,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf G#6.flac",
+   "rootMidi": 104,
+   "lowMidi": 104,
+   "highMidi": 104,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf A6.flac",
+   "rootMidi": 105,
+   "lowMidi": 105,
+   "highMidi": 105,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf A#6.flac",
+   "rootMidi": 106,
+   "lowMidi": 106,
+   "highMidi": 106,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf B6.flac",
+   "rootMidi": 107,
+   "lowMidi": 107,
+   "highMidi": 107,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf C7.flac",
+   "rootMidi": 108,
+   "lowMidi": 108,
+   "highMidi": 108,
+   "release": 10.0,
+   "lowVelocity": 0.6693,
+   "highVelocity": 0.7953,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF B-1.flac",
+   "rootMidi": 23,
+   "lowMidi": 21,
+   "highMidi": 24,
+   "release": 0.6,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF D#0.flac",
+   "rootMidi": 27,
+   "lowMidi": 25,
+   "highMidi": 27,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF F0.flac",
+   "rootMidi": 29,
+   "lowMidi": 28,
+   "highMidi": 30,
+   "release": 0.4,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF G0.flac",
+   "rootMidi": 31,
+   "lowMidi": 31,
+   "highMidi": 32,
+   "release": 0.3,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF A0.flac",
+   "rootMidi": 33,
+   "lowMidi": 33,
+   "highMidi": 34,
+   "release": 0.2,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF B0.flac",
+   "rootMidi": 35,
+   "lowMidi": 35,
+   "highMidi": 35,
+   "release": 0.1,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF C#1.flac",
+   "rootMidi": 37,
+   "lowMidi": 36,
+   "highMidi": 37,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF D1.flac",
+   "rootMidi": 38,
+   "lowMidi": 38,
+   "highMidi": 39,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF E1.flac",
+   "rootMidi": 40,
+   "lowMidi": 40,
+   "highMidi": 40,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF F1.flac",
+   "rootMidi": 41,
+   "lowMidi": 41,
+   "highMidi": 41,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF G1.flac",
+   "rootMidi": 43,
+   "lowMidi": 42,
+   "highMidi": 44,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF A1.flac",
+   "rootMidi": 45,
+   "lowMidi": 45,
+   "highMidi": 46,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF B1.flac",
+   "rootMidi": 47,
+   "lowMidi": 47,
+   "highMidi": 47,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF C2.flac",
+   "rootMidi": 48,
+   "lowMidi": 48,
+   "highMidi": 49,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF D2.flac",
+   "rootMidi": 50,
+   "lowMidi": 50,
+   "highMidi": 50,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF E2.flac",
+   "rootMidi": 52,
+   "lowMidi": 51,
+   "highMidi": 52,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF F2.flac",
+   "rootMidi": 53,
+   "lowMidi": 53,
+   "highMidi": 54,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF G2.flac",
+   "rootMidi": 55,
+   "lowMidi": 55,
+   "highMidi": 55,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF G#2.flac",
+   "rootMidi": 56,
+   "lowMidi": 56,
+   "highMidi": 56,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF A2.flac",
+   "rootMidi": 57,
+   "lowMidi": 57,
+   "highMidi": 57,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF A#2.flac",
+   "rootMidi": 58,
+   "lowMidi": 58,
+   "highMidi": 58,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF B2.flac",
+   "rootMidi": 59,
+   "lowMidi": 59,
+   "highMidi": 59,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF C3.flac",
+   "rootMidi": 60,
+   "lowMidi": 60,
+   "highMidi": 61,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF D3.flac",
+   "rootMidi": 62,
+   "lowMidi": 62,
+   "highMidi": 63,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF E3.flac",
+   "rootMidi": 64,
+   "lowMidi": 64,
+   "highMidi": 64,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF F3.flac",
+   "rootMidi": 65,
+   "lowMidi": 65,
+   "highMidi": 66,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF G3.flac",
+   "rootMidi": 67,
+   "lowMidi": 67,
+   "highMidi": 68,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF A3.flac",
+   "rootMidi": 69,
+   "lowMidi": 69,
+   "highMidi": 69,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF B3.flac",
+   "rootMidi": 71,
+   "lowMidi": 70,
+   "highMidi": 71,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF C4.flac",
+   "rootMidi": 72,
+   "lowMidi": 72,
+   "highMidi": 73,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF D4.flac",
+   "rootMidi": 74,
+   "lowMidi": 74,
+   "highMidi": 75,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF E4.flac",
+   "rootMidi": 76,
+   "lowMidi": 76,
+   "highMidi": 76,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF F4.flac",
+   "rootMidi": 77,
+   "lowMidi": 77,
+   "highMidi": 78,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF G4.flac",
+   "rootMidi": 79,
+   "lowMidi": 79,
+   "highMidi": 79,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF G#4.flac",
+   "rootMidi": 80,
+   "lowMidi": 80,
+   "highMidi": 80,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF A4.flac",
+   "rootMidi": 81,
+   "lowMidi": 81,
+   "highMidi": 81,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF A#4.flac",
+   "rootMidi": 82,
+   "lowMidi": 82,
+   "highMidi": 82,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF B4.flac",
+   "rootMidi": 83,
+   "lowMidi": 83,
+   "highMidi": 83,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF C#5.flac",
+   "rootMidi": 85,
+   "lowMidi": 84,
+   "highMidi": 85,
+   "release": 0.2,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF D5.flac",
+   "rootMidi": 86,
+   "lowMidi": 86,
+   "highMidi": 87,
+   "release": 0.4,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF E5.flac",
+   "rootMidi": 88,
+   "lowMidi": 88,
+   "highMidi": 88,
+   "release": 0.5,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF F5.flac",
+   "rootMidi": 89,
+   "lowMidi": 89,
+   "highMidi": 90,
+   "release": 0.6,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF G5.flac",
+   "rootMidi": 91,
+   "lowMidi": 91,
+   "highMidi": 92,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/FF A5.flac",
+   "rootMidi": 93,
+   "lowMidi": 93,
+   "highMidi": 94,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf B5.flac",
+   "rootMidi": 95,
+   "lowMidi": 95,
+   "highMidi": 95,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf C6.flac",
+   "rootMidi": 96,
+   "lowMidi": 96,
+   "highMidi": 97,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf C#6.flac",
+   "rootMidi": 97,
+   "lowMidi": 98,
+   "highMidi": 98,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf D6.flac",
+   "rootMidi": 98,
+   "lowMidi": 99,
+   "highMidi": 99,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf D#6.flac",
+   "rootMidi": 99,
+   "lowMidi": 100,
+   "highMidi": 100,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf E6.flac",
+   "rootMidi": 100,
+   "lowMidi": 101,
+   "highMidi": 101,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf F#6.flac",
+   "rootMidi": 102,
+   "lowMidi": 102,
+   "highMidi": 102,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf G6.flac",
+   "rootMidi": 103,
+   "lowMidi": 103,
+   "highMidi": 103,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf G#6.flac",
+   "rootMidi": 104,
+   "lowMidi": 104,
+   "highMidi": 104,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf A6.flac",
+   "rootMidi": 105,
+   "lowMidi": 105,
+   "highMidi": 105,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf A#6.flac",
+   "rootMidi": 106,
+   "lowMidi": 106,
+   "highMidi": 106,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf B6.flac",
+   "rootMidi": 107,
+   "lowMidi": 107,
+   "highMidi": 107,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  },
+  {
+   "path": "splendid/Mf C7.flac",
+   "rootMidi": 108,
+   "lowMidi": 108,
+   "highMidi": 108,
+   "release": 10.0,
+   "lowVelocity": 0.7953,
+   "highVelocity": 1.001,
+   "articulation": "pluck"
+  }
+ ],
+ "credit": "Splendid Grand Piano, public domain by AKAI; flac port by kinwie"
+}

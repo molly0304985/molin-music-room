@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+.env
+data/
+evidence/
+__pycache__/
+*.pyc
+*.sqlite3*
+*.tgz
+*.zip
+.guitar-edge/
+server_*.log
+li_archive.txt
+fetched.txt
+xiangrikui.wav
+repro*.mjs
+samples_src/
