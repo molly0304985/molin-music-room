@@ -3,7 +3,7 @@
 ## 上游
 
 本项目基于 [Stringhand](https://github.com/anhe2021212-spec/Stringhand) 扩展而来：原始代码、文档与原创示范曲按 **PolyForm Noncommercial 1.0.0** 授权（© anhe2021212-spec），本仓库保留该许可并沿用。
-茉林琴房（Molin Music Room）一侧的改动——单文件琴房主页、合奏声部与全曲谱、等我弹、真实采样接入、录音与混音、人声整形、调音台、本机 Agent 编曲口、编曲自动保存、课堂演示版等——同样按 PolyForm Noncommercial 1.0.0 发布。
+茉林琴房（Molin Music Room）一侧的改动——单文件琴房主页、合奏声部与全曲谱、等我弹、真实采样接入、录音与混音、人声整形、调音台、本机 Agent 编曲口、编曲自动保存等——按 **MIT** 发布（见 LICENSE-MIT.md）；对上游文件的改动同样是 MIT，但那些文件整体仍受 PolyForm 约束。范围见 LICENSE-STATUS.md。
 
 ## 采样（第三方，均不随本项目改变其许可）
 

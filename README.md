@@ -59,6 +59,7 @@ python -m unittest tests.test_music_files tests.test_audit tests.test_bridge
 
 ## 许可
 
-- 原始 Stringhand 代码与文档：PolyForm Noncommercial 1.0.0，© anhe2021212-spec；本项目修改部分沿用同一许可。**非商业**。
+- **上游 Stringhand 的代码与文档**：PolyForm Noncommercial 1.0.0，© anhe2021212-spec，**非商业**。上游那部分不是 OSI 意义上的「开源」，商用要另外授权。
+- **茉林琴房自己写的部分**：MIT（[LICENSE-MIT.md](LICENSE-MIT.md)）——单文件琴房主页 `public/index.html`、`backend/room_agent.py`、`backend/vocal_level.py`、`public/rec-tap.js`、`tools/room_agent_client.py`、文档与启动脚本，以及我们对上游文件的改动。范围表见 [LICENSE-STATUS.md](LICENSE-STATUS.md)。
 - 采样：CC0 为主，沙锤（Dim Cabasa）为 CC-BY-4.0，署名见 [NOTICE.md](NOTICE.md)。
 - 乐手林末的立绘：© 木耳乌鱼，经授权随本项目分发，不得单独拆出使用。
